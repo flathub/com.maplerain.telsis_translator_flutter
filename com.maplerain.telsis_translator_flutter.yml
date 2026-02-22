@@ -1,9 +1,6 @@
-# yaml-language-server: $schema=https://raw.githubusercontent.com/flatpak/flatpak-builder/main/data/flatpak-manifest.schema.json
-
----
 app-id: com.maplerain.telsis_translator_flutter
 runtime: org.freedesktop.Platform
-runtime-version: "22.08"
+runtime-version: "25.08"
 sdk: org.freedesktop.Sdk
 command: telsis_translator_flutter
 separate-locales: false
@@ -14,7 +11,6 @@ finish-args:
   - --device=dri
   - --share=network
 modules:
-  # telsis_translator_flutter
   - name: telsis_translator_flutter
     buildsystem: simple
     build-commands:
@@ -29,4 +25,3 @@ modules:
         url: https://github.com/vivian-ng/telsis_translator_flutter/releases/download/0.2.1/telsis-translator-flutter_0.2.1.tar.gz
         sha256: a3503ca6d986c578f96786ba39d966fbbc9726c92afe8496f254286bb9c6a2de
         strip-components: 0
-
